@@ -63,4 +63,10 @@ jobs:
         with: { path: out, merge-multiple: true }
       - run: |
           gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Silvester glasba" --notes "Audio sources and licences are listed in the README."
-          gh release upload "$TAG" out/*.mp4 --clobber
+          for f in out/*.mp4; do
+            for try in 1 2 3 4; do
+              gh release upload "$TAG" "$f" --clobber && continue 2
+              sleep $((try * 5))
+            done
+            echo "Upload failed: $f"; exit 1
+          done
