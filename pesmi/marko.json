@@ -1,0 +1,59 @@
+{
+ "title": "Marko skače",
+ "credit": "Slovenska ljudska  •  Glasba: Piano&Guitar TEAM (CC BY)",
+ "background": "ozadja/marko.jpg",
+ "audio": "audio/marko.webm",
+ "pos": [
+  960,
+  400
+ ],
+ "size": 100,
+ "lead": 4,
+ "lines": [
+  [
+   0.7,
+   6.1,
+   "Marko skače, Marko skače,\\Npo zelenoj trati,"
+  ],
+  [
+   6.1,
+   11.2,
+   "aj, aj, ajajaj,\\Npo zelenoj trati,"
+  ],
+  [
+   11.2,
+   16.1,
+   "aj, aj, ajajaj,\\Npo zelenoj trati."
+  ],
+  [
+   16.1,
+   21.5,
+   "V rokah nosi, v rokah nosi,\\Nsedem žutih zlatih,"
+  ],
+  [
+   21.5,
+   26.6,
+   "aj, aj, ajajaj,\\Nsedem žutih zlatih,"
+  ],
+  [
+   26.6,
+   31.4,
+   "aj, aj, ajajaj,\\Nsedem žutih zlatih."
+  ],
+  [
+   31.5,
+   36.9,
+   "Pijte, jejte, pijte, jejte,\\Nmoj'ga brata konji,"
+  ],
+  [
+   36.9,
+   42.0,
+   "aj, aj, ajajaj,\\Nmoj'ga brata konji,"
+  ],
+  [
+   42.0,
+   46.9,
+   "aj, aj, ajajaj,\\Nmoj'ga brata konji."
+  ]
+ ]
+}

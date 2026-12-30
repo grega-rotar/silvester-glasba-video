@@ -53,9 +53,11 @@ def main():
     probe = ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", song["audio"]]
     full = float(subprocess.check_output(probe))
     a, b = song.get("trim", [0, full])
-    duration = min(b, full) - a
+    lead = song.get("lead", 0)  # silent title card before the music
+    music = min(b, full) - a
+    duration = lead + music
     for l in song["lines"]:
-        l[0], l[1] = l[0] - a, l[1] - a
+        l[0], l[1] = l[0] - a + lead, l[1] - a + lead
     for p, q in zip(song["lines"], song["lines"][1:]):
         assert p[1] <= q[0] + 0.001, f"overlap: {p} {q}"
     pathlib.Path("t.ass").write_text(ass(song, duration), encoding="utf-8")
@@ -65,8 +67,8 @@ def main():
              f":d={n}:s=1920x1080:fps={FPS},eq=brightness=-0.04,ass=t.ass:fontsdir=fonts,"
              f"fade=t=in:d=0.6,fade=t=out:st={duration - 1.5}:d=1.5,format=yuv420p[v]")
     clean = "highpass=f=90,lowpass=f=6500,afftdn=nr=14:nt=s," if song.get("old") else ""
-    audio = (f"[1:a]atrim={a}:{a + duration},asetpts=PTS-STARTPTS,{clean}loudnorm=I=-14:TP=-1.5:LRA=11,"
-             f"aresample=48000,aformat=channel_layouts=stereo,afade=t=out:st={duration - 1.5}:d=1.5[a]")
+    audio = (f"[1:a]atrim={a}:{a + music},asetpts=PTS-STARTPTS,afade=t=in:d=0.05,{clean}loudnorm=I=-14:TP=-1.5:LRA=11,"
+             f"aresample=48000,aformat=channel_layouts=stereo,adelay={int(lead * 1000)}:all=1,afade=t=out:st={duration - 1.5}:d=1.5[a]")
     subprocess.check_call(["ffmpeg", "-y", "-loglevel", "warning", "-i", song["background"], "-i", song["audio"],
                            "-filter_complex", f"{video};{audio}", "-map", "[v]", "-map", "[a]", "-t", str(shown),
                            "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-c:a", "aac", "-b:a", "256k",
