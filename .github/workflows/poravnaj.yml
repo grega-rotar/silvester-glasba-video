@@ -1,0 +1,19 @@
+name: Align
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  align:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        song: [hribcek, plenicke, barcica, planincah, rada, cuk]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: pip install -q torch==2.5.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu && pip install -q demucs soundfile faster-whisper "numpy<2.3"
+      - run: python poravnaj.py ${{ matrix.song }} audio/${{ matrix.song }}.*

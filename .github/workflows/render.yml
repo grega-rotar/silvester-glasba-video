@@ -1,0 +1,62 @@
+name: Render
+on:
+  workflow_dispatch:
+    inputs:
+      seconds:
+        description: Render only the first N seconds (empty = full song)
+        default: ""
+      release:
+        description: Attach the videos to a release
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  songs:
+    runs-on: ubuntu-latest
+    outputs:
+      list: ${{ steps.l.outputs.list }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: echo "list=$(ls pesmi/*.json | xargs -n1 basename | sed 's/.json$//' | jq -Rnc '[inputs]')" >> "$GITHUB_OUTPUT"
+  render:
+    needs: songs
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        song: ${{ fromJson(needs.songs.outputs.list) }}
+    env:
+      SONG: ${{ matrix.song }}
+      SECONDS_ONLY: ${{ inputs.seconds }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: python3 render.py "pesmi/$SONG.json" "$SONG.mp4" $SECONDS_ONLY
+      - name: Check the result and take sample frames
+        run: |
+          ffprobe -v error -show_entries stream=codec_name,width,height,r_frame_rate,duration -of compact "$SONG.mp4"
+          ffmpeg -hide_banner -i "$SONG.mp4" -af volumedetect,silencedetect=n=-45dB:d=2 -vn -f null - 2>&1 | grep -E 'mean_volume|max_volume|silence_' || true
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$SONG.mp4")
+          ffmpeg -loglevel error -y -i "$SONG.mp4" -vf "fps=12/$D,scale=640:-1,tile=4x3" -frames:v 1 "$SONG.jpg"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.song }}
+          path: |
+            ${{ matrix.song }}.mp4
+            ${{ matrix.song }}.jpg
+          compression-level: 0
+  release:
+    if: inputs.release
+    needs: render
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: out, merge-multiple: true }
+      - run: gh release create "v${{ github.run_number }}" out/*.mp4 --repo "$GITHUB_REPOSITORY" --title "Silvester glasba" --notes "Audio sources and licences are listed in the README."
