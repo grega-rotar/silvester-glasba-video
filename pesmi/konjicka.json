@@ -4,100 +4,190 @@
  "background": "ozadja/konjicka.jpg",
  "audio": "audio/konjicka.m4a",
  "pos": [
-  770,
-  330
+  960,
+  250
  ],
- "size": 112,
- "lines": [
+ "width": 1600,
+ "rows": [
   [
-   6.3,
-   13.4,
-   "Moj očka 'ma konjička dva,\\Noba sta lepa, lepa šimelna,"
+   7.04,
+   10.15,
+   "Moj očka 'ma konjička dva,"
   ],
   [
-   13.4,
-   19.6,
-   "hojladrija, drija, drija, drija, drom,\\Nhojladrija, drija, drija, drom."
+   10.69,
+   13.49,
+   "oba sta lepa, lepa šimelna,"
   ],
   [
-   19.6,
-   26.8,
-   "Za enega jaz prosil bom,\\Nda drevi v vas pojezdil bom,"
+   13.85,
+   17.08,
+   "hojladrija, drija, drija, drija, drom,"
   ],
   [
-   26.8,
-   33.1,
-   "hojladrija, drija, drija, drija, drom,\\Nhojladrija, drija, drija, drom."
+   17.24,
+   19.66,
+   "hojladrija, drija, drija, drom."
   ],
   [
-   33.1,
-   40.2,
-   "Čez tri gore, čez tri dole,\\Nčez tri zelene travnike,"
+   20.54,
+   23.73,
+   "Za enega jaz prosil bom,"
   ],
   [
-   40.2,
+   23.87,
+   26.99,
+   "da drevi v vas pojezdil bom,"
+  ],
+  [
+   27.29,
+   30.38,
+   "hojladrija, drija, drija, drija, drom,"
+  ],
+  [
+   30.66,
+   33.0,
+   "hojladrija, drija, drija, drom."
+  ],
+  [
+   33.86,
+   36.93,
+   "Čez tri gore, čez tri dole,"
+  ],
+  [
+   37.21,
+   40.25,
+   "čez tri zelene travnike,"
+  ],
+  [
+   40.57,
+   43.92,
+   "hojladrija, drija, drija, drija, drom,"
+  ],
+  [
+   43.92,
    46.6,
-   "hojladrija, drija, drija, drija, drom,\\Nhojladrija, drija, drija, drom."
+   "hojladrija, drija, drija, drom."
   ],
   [
-   71.0,
-   77.7,
-   "Moj očka 'ma konjička dva,\\Noba sta lepa, lepa šimelna,"
+   71.68,
+   74.57,
+   "Moj očka 'ma konjička dva,"
   ],
   [
-   77.7,
+   74.93,
+   77.69,
+   "oba sta lepa, lepa šimelna,"
+  ],
+  [
+   77.99,
+   80.98,
+   "hojladrija, drija, drija, drija, drom,"
+  ],
+  [
+   81.18,
    83.4,
-   "hojladrija, drija, drija, drija, drom,\\Nhojladrija, drija, drija, drom."
+   "hojladrija, drija, drija, drom."
   ],
   [
-   83.4,
-   90.4,
-   "Za enega jaz prosil bom,\\Nda drevi v vas pojezdil bom,"
+   84.3,
+   87.43,
+   "Za enega jaz prosil bom,"
   ],
   [
-   90.4,
-   96.5,
-   "hojladrija, drija, drija, drija, drom,\\Nhojladrija, drija, drija, drom."
+   87.53,
+   90.53,
+   "da drevi v vas pojezdil bom,"
   ],
   [
-   96.5,
-   103.2,
-   "Čez tri gore, čez tri dole,\\Nčez tri zelene travnike,"
+   90.81,
+   93.76,
+   "hojladrija, drija, drija, drija, drom,"
   ],
   [
-   103.2,
-   109.3,
-   "hojladrija, drija, drija, drija, drom,\\Nhojladrija, drija, drija, drom."
+   94.02,
+   96.26,
+   "hojladrija, drija, drija, drom."
   ],
   [
-   133.4,
-   139.9,
-   "Moj očka 'ma konjička dva,\\Noba sta lepa, lepa šimelna,"
+   97.2,
+   100.13,
+   "Čez tri gore, čez tri dole,"
   ],
   [
-   139.9,
-   145.9,
-   "hojladrija, drija, drija, drija, drom,\\Nhojladrija, drija, drija, drom."
+   100.45,
+   103.31,
+   "čez tri zelene travnike,"
   ],
   [
-   145.9,
-   152.8,
-   "Za enega jaz prosil bom,\\Nda drevi v vas pojezdil bom,"
+   103.63,
+   106.62,
+   "hojladrija, drija, drija, drija, drom,"
   ],
   [
-   152.8,
-   158.8,
-   "hojladrija, drija, drija, drija, drom,\\Nhojladrija, drija, drija, drom."
+   106.88,
+   109.08,
+   "hojladrija, drija, drija, drom."
   ],
   [
-   158.9,
-   165.4,
-   "Čez tri gore, čez tri dole,\\Nčez tri zelene travnike,"
+   134.24,
+   137.11,
+   "Moj očka 'ma konjička dva,"
   ],
   [
-   165.4,
-   172.0,
-   "hojladrija, drija, drija, drija, drom,\\Nhojladrija, drija, drija, drom."
+   137.47,
+   140.19,
+   "oba sta lepa, lepa šimelna,"
+  ],
+  [
+   140.49,
+   143.44,
+   "hojladrija, drija, drija, drija, drom,"
+  ],
+  [
+   143.66,
+   145.82,
+   "hojladrija, drija, drija, drom."
+  ],
+  [
+   146.72,
+   149.73,
+   "Za enega jaz prosil bom,"
+  ],
+  [
+   149.87,
+   152.87,
+   "da drevi v vas pojezdil bom,"
+  ],
+  [
+   153.13,
+   156.12,
+   "hojladrija, drija, drija, drija, drom,"
+  ],
+  [
+   156.34,
+   158.62,
+   "hojladrija, drija, drija, drom."
+  ],
+  [
+   159.56,
+   162.43,
+   "Čez tri gore, čez tri dole,"
+  ],
+  [
+   162.69,
+   165.61,
+   "čez tri zelene travnike,"
+  ],
+  [
+   165.93,
+   168.93,
+   "hojladrija, drija, drija, drija, drom,"
+  ],
+  [
+   169.18,
+   172.24,
+   "hojladrija, drija, drija, drom."
   ]
  ]
 }

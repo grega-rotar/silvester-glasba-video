@@ -1,122 +1,182 @@
 {
- "title": "En hribček\\Nbom kupil",
+ "title": "En hribček\nbom kupil",
  "credit": "Slovenska ljudska  •  Izvaja: Podpeški oktet, 2014 (CC BY, posnetek Igor Trček)",
  "background": "ozadja/hribcek.jpg",
  "audio": "audio/hribcek.m4a",
  "pos": [
   960,
-  800
+  810
  ],
- "size": 122,
  "lead": 4,
  "trim": [
   0,
   128.5
  ],
- "lines": [
+ "width": 1400,
+ "rows": [
   [
-   1.8,
-   9.5,
-   "En hribček bom kupil,\\Nbom trte sadil,"
+   2.26,
+   5.75,
+   "En hribček bom kupil,"
   ],
   [
-   9.5,
-   18.1,
-   "prijat'le bom vabil,\\Nše sam ga bom pil."
+   5.91,
+   9.23,
+   "bom trte sadil,"
   ],
   [
-   18.1,
-   21.7,
-   "Sladko vince piti,\\Nto me veseli,"
+   9.89,
+   13.71,
+   "prijat'le bom vabil,"
   ],
   [
-   21.7,
-   26.8,
-   "dobre volje biti\\Nsvoje žive dni,"
+   13.89,
+   17.18,
+   "še sam ga bom pil."
   ],
   [
-   26.8,
-   31.3,
+   18.52,
+   20.36,
+   "Sladko vince piti,"
+  ],
+  [
+   20.36,
+   21.74,
+   "to me veseli,"
+  ],
+  [
+   22.12,
+   23.79,
+   "dobre volje biti"
+  ],
+  [
+   23.97,
+   25.87,
+   "svoje žive dni,"
+  ],
+  [
+   27.15,
+   30.09,
    "svoje žive dni"
   ],
   [
-   31.4,
-   35.5,
+   31.75,
+   35.19,
    "brez vseh skrbi,"
   ],
   [
-   35.5,
-   41.0,
+   35.86,
+   39.82,
    "to me srčno veseli."
   ],
   [
-   42.5,
-   50.5,
-   "Tam gori za hramom\\Nen trsek stoji,"
+   42.94,
+   46.87,
+   "Tam gori za hramom"
   ],
   [
-   50.5,
-   59.4,
-   "je z grozdjem obložen,\\Nga komaj drži."
+   47.01,
+   49.67,
+   "en trsek stoji,"
   ],
   [
-   59.7,
-   63.5,
-   "Sladko vince piti,\\Nto me veseli,"
+   50.91,
+   54.99,
+   "je z grozdjem obložen,"
   ],
   [
-   63.5,
-   69.1,
-   "dobre volje biti\\Nsvoje žive dni,"
+   55.09,
+   58.18,
+   "ga komaj drži."
   ],
   [
-   69.1,
-   73.8,
+   60.12,
+   62.04,
+   "Sladko vince piti,"
+  ],
+  [
+   62.06,
+   63.46,
+   "to me veseli,"
+  ],
+  [
+   63.9,
+   65.65,
+   "dobre volje biti"
+  ],
+  [
+   65.83,
+   67.91,
+   "svoje žive dni,"
+  ],
+  [
+   69.51,
+   72.63,
    "svoje žive dni"
   ],
   [
-   74.0,
-   78.0,
+   74.35,
+   77.75,
    "brez vseh skrbi,"
   ],
   [
-   78.0,
-   83.6,
+   78.4,
+   82.44,
    "to me srčno veseli."
   ],
   [
-   85.0,
-   92.8,
-   "Konjički škrebljajo,\\Nker vozijo težko,"
+   85.44,
+   88.72,
+   "Konjički škrebljajo,"
   ],
   [
-   92.8,
-   101.6,
-   "ker vince peljajo,\\Nki močno je sladko."
+   89.09,
+   91.85,
+   "ker vozijo težko,"
   ],
   [
-   102.3,
-   106.3,
-   "Sladko vince piti,\\Nto me veseli,"
+   93.25,
+   96.63,
+   "ker vince peljajo,"
   ],
   [
-   106.3,
-   112.0,
-   "dobre volje biti\\Nsvoje žive dni,"
+   97.07,
+   100.44,
+   "ki močno je sladko."
   ],
   [
-   112.1,
-   116.8,
+   102.72,
+   104.52,
+   "Sladko vince piti,"
+  ],
+  [
+   104.7,
+   106.2,
+   "to me veseli,"
+  ],
+  [
+   106.68,
+   108.47,
+   "dobre volje biti"
+  ],
+  [
+   108.69,
+   110.83,
+   "svoje žive dni,"
+  ],
+  [
+   112.47,
+   115.61,
    "svoje žive dni"
   ],
   [
-   117.1,
-   121.2,
+   117.45,
+   120.89,
    "brez vseh skrbi,"
   ],
   [
-   121.2,
-   127.9,
+   121.59,
+   126.66,
    "to me srčno veseli."
   ]
  ]

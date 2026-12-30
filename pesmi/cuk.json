@@ -4,70 +4,130 @@
  "background": "ozadja/cuk.jpg",
  "audio": "audio/cuk.m4a",
  "pos": [
-  1230,
+  1240,
   590
  ],
- "size": 120,
- "lines": [
+ "width": 1060,
+ "rows": [
   [
-   19.2,
-   27.9,
-   "Čuk se je oženil,\\Ntralala, tralala,"
+   19.56,
+   21.86,
+   "Čuk se je oženil,"
   ],
   [
-   27.9,
-   33.9,
-   "sova ga je vzela,\\Nhopsasa."
+   22.53,
+   26.87,
+   "tralala, tralala,"
   ],
   [
-   35.0,
-   43.7,
-   "Čuk sedi na veji,\\Ntralala, tralala,"
+   28.31,
+   30.45,
+   "sova ga je vzela,"
   ],
   [
-   43.7,
-   49.6,
-   "sova na vereji,\\Nhopsasa."
+   31.18,
+   32.66,
+   "hopsasa."
   ],
   [
-   52.3,
-   61.0,
-   "Sova čuku miga,\\Ntralala, tralala,"
+   35.44,
+   37.3,
+   "Čuk sedi na veji,"
   ],
   [
-   61.0,
-   66.8,
-   "češ, pa se vzemiva,\\Nhopsasa."
+   38.35,
+   42.67,
+   "tralala, tralala,"
   ],
   [
-   70.8,
-   79.2,
-   "Čuk pa sovo vpraša,\\Ntralala, tralala,"
+   44.07,
+   46.21,
+   "sova na vereji,"
   ],
   [
-   79.2,
-   85.4,
-   "kol'ko dota znaša,\\Nhopsasa."
+   47.0,
+   48.4,
+   "hopsasa."
   ],
   [
-   86.7,
-   95.2,
-   "Eno bučo vina,\\Ntralala, tralala,"
+   52.66,
+   54.8,
+   "Sova čuku miga,"
   ],
   [
-   95.2,
-   101.2,
-   "en'ga petelina,\\Nhopsasa."
+   55.55,
+   59.67,
+   "tralala, tralala,"
   ],
   [
-   102.8,
-   111.0,
-   "Vino bova spila,\\Ntralala, tralala,"
+   61.27,
+   63.43,
+   "češ, pa se vzemiva,"
   ],
   [
-   111.0,
-   117,
-   "bučo pa razbila,\\Nhopsasa."
+   64.14,
+   65.58,
+   "hopsasa."
+  ],
+  [
+   71.22,
+   73.38,
+   "Čuk pa sovo vpraša,"
+  ],
+  [
+   74.13,
+   78.45,
+   "tralala, tralala,"
+  ],
+  [
+   79.83,
+   82.88,
+   "kol'ko dota znaša,"
+  ],
+  [
+   83.1,
+   84.18,
+   "hopsasa."
+  ],
+  [
+   87.06,
+   89.16,
+   "Eno bučo vina,"
+  ],
+  [
+   89.93,
+   94.29,
+   "tralala, tralala,"
+  ],
+  [
+   95.77,
+   97.85,
+   "en'ga petelina,"
+  ],
+  [
+   98.64,
+   100.0,
+   "hopsasa."
+  ],
+  [
+   102.84,
+   105.02,
+   "Vino bova spila,"
+  ],
+  [
+   105.72,
+   110.01,
+   "tralala, tralala,"
+  ],
+  [
+   111.43,
+   113.57,
+   "bučo pa razbila,"
+  ],
+  [
+   113.63,
+   115.88,
+   "hopsasa."
   ]
  ]
 }

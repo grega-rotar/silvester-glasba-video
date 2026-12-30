@@ -1,98 +1,163 @@
 {
- "title": "Al' me boš\\Nkaj rada imela",
+ "title": "Al' me boš\nkaj rada imela",
  "credit": "Slovenska ljudska  •  Izvaja: Milka Polancer Schneid, 1917 (javna last)",
  "background": "ozadja/rada.jpg",
  "audio": "audio/rada.mp3",
  "pos": [
   620,
-  520
+  500
  ],
- "size": 122,
  "trim": [
   2,
   80.6
  ],
  "old": true,
- "lines": [
+ "width": 1000,
+ "rows": [
   [
-   9.7,
-   14.2,
-   "Al' me boš\\Nkaj rada imela,"
+   10.12,
+   12.1,
+   "Al' me boš"
   ],
   [
-   14.2,
-   18.3,
-   "ko bom nosil\\Nsuknjo belo,"
+   12.2,
+   14.01,
+   "kaj rada imela,"
   ],
   [
-   18.3,
-   22.4,
+   14.63,
+   16.43,
+   "ko bom nosil"
+  ],
+  [
+   16.57,
+   18.05,
+   "suknjo belo,"
+  ],
+  [
+   18.65,
+   21.47,
    "sabljico pripasano,"
   ],
   [
-   22.4,
-   26.8,
+   22.79,
+   25.68,
    "puškico nabasano?"
   ],
   [
-   26.8,
-   31.5,
-   "Jaz bi te že\\Nrada imela,"
+   27.22,
+   29.54,
+   "Jaz bi te že"
   ],
   [
-   31.5,
-   35.7,
-   "ko bi te\\Nsirota smela,"
+   29.78,
+   31.23,
+   "rada imela,"
   ],
   [
-   35.7,
-   39.7,
+   31.87,
+   32.73,
+   "ko bi te"
+  ],
+  [
+   33.61,
+   35.47,
+   "sirota smela,"
+  ],
+  [
+   36.05,
+   38.97,
    "pa mi mamca branijo,"
   ],
   [
-   39.7,
-   44.4,
-   "da imaš premajhno\\Nkajžico."
+   40.13,
+   40.9,
+   "da imaš"
   ],
   [
-   44.4,
-   49.1,
-   "Kajžica res\\Nni velika,"
+   41.0,
+   43.32,
+   "premajhno kajžico."
   ],
   [
-   49.1,
-   53.2,
-   "pa sem fantič,\\Nkot se šika,"
+   44.76,
+   47.3,
+   "Kajžica res"
   ],
   [
-   53.2,
-   57.3,
-   "še en mesec\\Nal' pa dva,"
+   47.42,
+   48.93,
+   "ni velika,"
   ],
   [
-   57.3,
-   62.0,
-   "se boš še za mano\\Njokala."
+   49.51,
+   51.47,
+   "pa sem fantič,"
   ],
   [
-   62.0,
-   66.7,
-   "Jaz se že\\Nne bom jokala,"
+   51.57,
+   53.01,
+   "kot se šika,"
   ],
   [
-   66.7,
-   70.9,
-   "rajši si bom\\Ndruz'ga zbrala,"
+   53.63,
+   55.75,
+   "še en mesec"
   ],
   [
-   70.9,
-   75.1,
-   "taz'ga, k' 'ma\\Nzadost' blaga,"
+   55.83,
+   56.51,
+   "al' pa dva,"
   ],
   [
-   75.1,
-   80,
-   "hišico pa\\Nv štuka dva."
+   57.67,
+   58.6,
+   "se boš še"
+  ],
+  [
+   58.7,
+   60.9,
+   "za mano jokala."
+  ],
+  [
+   62.42,
+   64.68,
+   "Jaz se že"
+  ],
+  [
+   64.9,
+   66.47,
+   "ne bom jokala,"
+  ],
+  [
+   67.07,
+   69.01,
+   "rajši si bom"
+  ],
+  [
+   69.09,
+   70.69,
+   "druz'ga zbrala,"
+  ],
+  [
+   71.27,
+   72.13,
+   "taz'ga, k' 'ma"
+  ],
+  [
+   73.17,
+   74.27,
+   "zadost' blaga,"
+  ],
+  [
+   75.53,
+   77.58,
+   "hišico pa"
+  ],
+  [
+   77.66,
+   78.82,
+   "v štuka dva."
   ]
  ]
 }

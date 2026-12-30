@@ -1,78 +1,78 @@
 {
- "title": "Barčica\\Npo morju plava",
+ "title": "Barčica\npo morju plava",
  "credit": "Slovenska ljudska  •  Izvaja: Milka Polancer Schneid, 1918 (javna last)",
  "background": "ozadja/barcica.jpg",
  "audio": "audio/barcica.mp3",
  "pos": [
   960,
-  540
+  560
  ],
- "size": 125,
  "trim": [
   4,
   77.8
  ],
  "old": true,
- "lines": [
+ "width": 1500,
+ "rows": [
   [
-   10.0,
-   14.1,
-   "Barčica\\Npo morju plava,"
+   10.46,
+   14.32,
+   "Barčica po morju plava,"
   ],
   [
-   14.1,
-   18.8,
+   14.48,
+   18.09,
    "drevesa se priklanjajo,"
   ],
   [
-   18.8,
-   23.4,
-   "oj, le naprej,\\Noj, le naprej,"
+   19.25,
+   23.35,
+   "oj, le naprej, oj, le naprej,"
   ],
   [
-   23.4,
-   27.7,
+   23.83,
+   28.09,
    "dokler je še vetra kej,"
   ],
   [
-   27.7,
-   32.4,
-   "oj, le naprej,\\Noj, le naprej,"
+   28.11,
+   32.38,
+   "oj, le naprej, oj, le naprej,"
   ],
   [
-   32.4,
-   38.5,
+   32.8,
+   37.4,
    "dokler je še vetra kej."
   ],
   [
-   45.9,
-   50.6,
-   "Barčica\\Npo morju plava,"
+   46.3,
+   50.34,
+   "Barčica po morju plava,"
   ],
   [
    50.6,
-   55.0,
+   54.13,
    "jadra se razpenjajo,"
   ],
   [
-   55.0,
-   59.7,
-   "oj, le naprej,\\Noj, le naprej,"
+   55.37,
+   59.47,
+   "oj, le naprej, oj, le naprej,"
   ],
   [
-   59.7,
-   64.1,
-   "do brezkončnih\\Nkrajev mej,"
+   60.07,
+   63.91,
+   "do brezkončnih krajev mej,"
   ],
   [
-   64.1,
-   69.0,
-   "oj, le naprej,\\Noj, le naprej,"
+   64.51,
+   69.06,
+   "oj, le naprej, oj, le naprej,"
   ],
   [
-   69.0,
-   75.1,
-   "do brezkončnih\\Nkrajev mej."
+   69.44,
+   74.38,
+   "do brezkončnih krajev mej."
   ]
  ]
 }

@@ -25,4 +25,4 @@ Marked public domain, from the Library of Congress National Jukebox:
 | Na planincah | [Milka Polancer Schneid, 1918](https://archive.org/details/loc-jukebox-29560-na-planincah-solnce-sije) |
 | Barčica po morju plava | [Milka Polancer Schneid, 1918](https://archive.org/details/loc-jukebox-29572-bar-ica-po-morju-plava) |
 
-Backgrounds were made with an image generator. Font: Poppins (SIL Open Font License).
+Backgrounds were made with an image generator. Font: Fraunces (SIL Open Font License).

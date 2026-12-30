@@ -4,74 +4,119 @@
  "background": "ozadja/plenicke.jpg",
  "audio": "audio/plenicke.webm",
  "pos": [
-  1270,
-  570
+  1290,
+  560
  ],
- "size": 108,
  "lead": 4,
  "trim": [
   0,
   94
  ],
- "lines": [
+ "width": 1080,
+ "rows": [
   [
-   0,
-   7.3,
-   "Pleničke je prala\\Npri mrzlem studenc',"
+   0.22,
+   3.28,
+   "Pleničke je prala"
   ],
   [
-   7.3,
-   15.0,
-   "pa pride k njej fantič,\\Nkorajžen ko ptič,"
+   3.7,
+   6.72,
+   "pri mrzlem studenc',"
   ],
   [
-   15.0,
-   22.9,
-   "prav milo jo vpraša:\\Noj, ljubica ti,"
+   7.7,
+   11.33,
+   "pa pride k njej fantič,"
   ],
   [
-   22.9,
-   30.1,
+   11.41,
+   14.31,
+   "korajžen ko ptič,"
+  ],
+  [
+   15.39,
+   18.81,
+   "prav milo jo vpraša:"
+  ],
+  [
+   19.43,
+   22.03,
+   "oj, ljubica ti,"
+  ],
+  [
+   23.26,
+   29.0,
    "zakaj imaš solzne oči?"
   ],
   [
-   30.7,
-   38.3,
-   "Zakaj me sprašuješ,\\Nko sam dobro veš,"
+   31.14,
+   34.75,
+   "Zakaj me sprašuješ,"
   ],
   [
-   38.3,
-   46.1,
-   "kako je eni rož'ci\\Nv suhemu glaž'."
+   34.79,
+   37.71,
+   "ko sam dobro veš,"
   ],
   [
-   46.1,
-   54.0,
-   "Če ji ne prilivaš,\\Nse kmal' posuši,"
+   38.71,
+   42.68,
+   "kako je eni rož'ci"
   ],
   [
-   54.0,
-   62.0,
+   42.8,
+   45.62,
+   "v suhemu glaž'."
+  ],
+  [
+   46.48,
+   50.13,
+   "Če ji ne prilivaš,"
+  ],
+  [
+   50.29,
+   53.17,
+   "se kmal' posuši,"
+  ],
+  [
+   54.37,
+   60.76,
    "zato imam solzne oči."
   ],
   [
-   62.4,
-   70.0,
-   "Lansko leto so cvele\\Nmi lilije lepo,"
+   62.82,
+   66.01,
+   "Lansko leto so cvele"
   ],
   [
-   70.0,
-   77.8,
-   "a letos so vzele\\Nod mene slovo."
+   66.45,
+   69.03,
+   "mi lilije lepo,"
   ],
   [
-   77.8,
-   86.1,
-   "Zdaj sineku pojem,\\Nda lažje zaspi,"
+   70.39,
+   73.59,
+   "a letos so vzele"
   ],
   [
-   86.1,
-   93.2,
+   74.17,
+   76.88,
+   "od mene slovo."
+  ],
+  [
+   78.2,
+   82.03,
+   "Zdaj sineku pojem,"
+  ],
+  [
+   82.19,
+   85.13,
+   "da lažje zaspi,"
+  ],
+  [
+   86.47,
+   92.6,
    "zato imam solzne oči."
   ]
  ]

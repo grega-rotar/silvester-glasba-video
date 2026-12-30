@@ -5,56 +5,101 @@
  "audio": "audio/marko.webm",
  "pos": [
   960,
-  400
+  390
  ],
- "size": 145,
  "lead": 4,
- "lines": [
+ "zoom": 0.02,
+ "width": 1300,
+ "rows": [
   [
-   0.7,
+   1.1,
+   3.4,
+   "Marko skače, Marko skače,"
+  ],
+  [
+   3.6,
    6.1,
-   "Marko skače, Marko skače,\\Npo zelenoj trati,"
+   "po zelenoj trati,"
   ],
   [
-   6.1,
+   6.3,
+   8.5,
+   "aj, aj, ajajaj,"
+  ],
+  [
+   8.8,
    11.2,
-   "aj, aj, ajajaj,\\Npo zelenoj trati,"
+   "po zelenoj trati,"
   ],
   [
-   11.2,
-   16.1,
-   "aj, aj, ajajaj,\\Npo zelenoj trati."
+   11.4,
+   13.6,
+   "aj, aj, ajajaj,"
   ],
   [
-   16.1,
-   21.5,
-   "V rokah nosi, v rokah nosi,\\Nsedem žutih zlatih,"
+   13.9,
+   16.4,
+   "po zelenoj trati."
   ],
   [
-   21.5,
-   26.6,
-   "aj, aj, ajajaj,\\Nsedem žutih zlatih,"
+   16.6,
+   19.1,
+   "V rokah nosi, v rokah nosi,"
   ],
   [
-   26.6,
-   31.4,
-   "aj, aj, ajajaj,\\Nsedem žutih zlatih."
+   19.3,
+   21.6,
+   "sedem žutih zlatih,"
   ],
   [
-   31.5,
-   36.9,
-   "Pijte, jejte, pijte, jejte,\\Nmoj'ga brata konji,"
+   21.8,
+   24.0,
+   "aj, aj, ajajaj,"
   ],
   [
-   36.9,
+   24.3,
+   26.7,
+   "sedem žutih zlatih,"
+  ],
+  [
+   26.9,
+   29.1,
+   "aj, aj, ajajaj,"
+  ],
+  [
+   29.4,
+   31.9,
+   "sedem žutih zlatih."
+  ],
+  [
+   32.0,
+   34.3,
+   "Pijte, jejte, pijte, jejte,"
+  ],
+  [
+   34.5,
+   36.8,
+   "moj'ga brata konji,"
+  ],
+  [
+   37.0,
+   39.2,
+   "aj, aj, ajajaj,"
+  ],
+  [
+   39.5,
+   41.8,
+   "moj'ga brata konji,"
+  ],
+  [
    42.0,
-   "aj, aj, ajajaj,\\Nmoj'ga brata konji,"
+   44.2,
+   "aj, aj, ajajaj,"
   ],
   [
-   42.0,
-   46.9,
-   "aj, aj, ajajaj,\\Nmoj'ga brata konji."
+   44.5,
+   47.0,
+   "moj'ga brata konji."
   ]
- ],
- "zoom": 0.02
+ ]
 }
