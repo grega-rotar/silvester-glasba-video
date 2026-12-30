@@ -1,0 +1,21 @@
+name: Transcribe
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  transcribe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        song: [hribcek, regiment, konjicka, cuk, plenicke, marko_zbor, rada, planincah, barcica]
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - run: pip install -q faster-whisper
+      - run: ffmpeg -loglevel error -i audio/${{ matrix.song }}.* -ac 1 -ar 16000 in.wav && python poslusaj.py ${{ matrix.song }} in.wav
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.song }}
+          path: ${{ matrix.song }}.json
