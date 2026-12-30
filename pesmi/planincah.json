@@ -1,0 +1,78 @@
+{
+ "title": "Na planincah",
+ "credit": "Slovenska ljudska  •  Izvaja: Milka Polancer Schneid, 1918 (javna last)",
+ "background": "ozadja/planincah.jpg",
+ "audio": "audio/planincah.mp3",
+ "pos": [
+  960,
+  420
+ ],
+ "size": 125,
+ "trim": [
+  7,
+  116
+ ],
+ "old": true,
+ "lines": [
+  [
+   12.2,
+   18.2,
+   "Na planincah\\Nsončece sije,"
+  ],
+  [
+   18.2,
+   24.1,
+   "na planincah\\Nsončece sije,"
+  ],
+  [
+   24.1,
+   30.1,
+   "na planincah\\Nsončece sije,"
+  ],
+  [
+   30.1,
+   37.5,
+   "na planincah\\Nluštno je!"
+  ],
+  [
+   37.8,
+   46.5,
+   "holadrija, holadrija,\\Nholadrija, holadrija,"
+  ],
+  [
+   46.5,
+   56.4,
+   "holadrija, holadrija,\\Nholadrija, holadro!"
+  ],
+  [
+   71.8,
+   77.6,
+   "Pastirička\\Nkravce pase,"
+  ],
+  [
+   77.6,
+   83.2,
+   "ona ima\\Nsvoje špase,"
+  ],
+  [
+   83.2,
+   89.0,
+   "pa še ena pravi:\\Njuhej, juhej,"
+  ],
+  [
+   89.0,
+   96.6,
+   "na planincah\\Nluštno je!"
+  ],
+  [
+   96.9,
+   105.6,
+   "holadrija, holadrija,\\Nholadrija, holadrija,"
+  ],
+  [
+   105.6,
+   115.3,
+   "holadrija, holadrija,\\Nholadrija, holadro!"
+  ]
+ ]
+}

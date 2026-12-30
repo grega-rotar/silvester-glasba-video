@@ -1,0 +1,78 @@
+{
+ "title": "Barčica\\Npo morju plava",
+ "credit": "Slovenska ljudska  •  Izvaja: Milka Polancer Schneid, 1918 (javna last)",
+ "background": "ozadja/barcica.jpg",
+ "audio": "audio/barcica.mp3",
+ "pos": [
+  960,
+  540
+ ],
+ "size": 125,
+ "trim": [
+  4,
+  77.8
+ ],
+ "old": true,
+ "lines": [
+  [
+   10.0,
+   14.1,
+   "Barčica\\Npo morju plava,"
+  ],
+  [
+   14.1,
+   18.8,
+   "drevesa se priklanjajo,"
+  ],
+  [
+   18.8,
+   23.4,
+   "oj, le naprej,\\Noj, le naprej,"
+  ],
+  [
+   23.4,
+   27.7,
+   "dokler je še vetra kej,"
+  ],
+  [
+   27.7,
+   32.4,
+   "oj, le naprej,\\Noj, le naprej,"
+  ],
+  [
+   32.4,
+   38.5,
+   "dokler je še vetra kej."
+  ],
+  [
+   45.9,
+   50.6,
+   "Barčica\\Npo morju plava,"
+  ],
+  [
+   50.6,
+   55.0,
+   "jadra se razpenjajo,"
+  ],
+  [
+   55.0,
+   59.7,
+   "oj, le naprej,\\Noj, le naprej,"
+  ],
+  [
+   59.7,
+   64.1,
+   "do brezkončnih\\Nkrajev mej,"
+  ],
+  [
+   64.1,
+   69.0,
+   "oj, le naprej,\\Noj, le naprej,"
+  ],
+  [
+   69.0,
+   75.1,
+   "do brezkončnih\\Nkrajev mej."
+  ]
+ ]
+}
