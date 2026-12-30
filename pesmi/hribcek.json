@@ -1,0 +1,123 @@
+{
+ "title": "En hribček\\Nbom kupil",
+ "credit": "Slovenska ljudska  •  Izvaja: Podpeški oktet, 2014 (CC BY, posnetek Igor Trček)",
+ "background": "ozadja/hribcek.jpg",
+ "audio": "audio/hribcek.m4a",
+ "pos": [
+  960,
+  800
+ ],
+ "size": 122,
+ "lead": 4,
+ "trim": [
+  0,
+  128.5
+ ],
+ "lines": [
+  [
+   1.8,
+   9.5,
+   "En hribček bom kupil,\\Nbom trte sadil,"
+  ],
+  [
+   9.5,
+   18.1,
+   "prijat'le bom vabil,\\Nše sam ga bom pil."
+  ],
+  [
+   18.1,
+   21.7,
+   "Sladko vince piti,\\Nto me veseli,"
+  ],
+  [
+   21.7,
+   26.8,
+   "dobre volje biti\\Nsvoje žive dni,"
+  ],
+  [
+   26.8,
+   31.3,
+   "svoje žive dni"
+  ],
+  [
+   31.4,
+   35.5,
+   "brez vseh skrbi,"
+  ],
+  [
+   35.5,
+   41.0,
+   "to me srčno veseli."
+  ],
+  [
+   42.5,
+   50.5,
+   "Tam gori za hramom\\Nen trsek stoji,"
+  ],
+  [
+   50.5,
+   59.4,
+   "je z grozdjem obložen,\\Nga komaj drži."
+  ],
+  [
+   59.7,
+   63.5,
+   "Sladko vince piti,\\Nto me veseli,"
+  ],
+  [
+   63.5,
+   69.1,
+   "dobre volje biti\\Nsvoje žive dni,"
+  ],
+  [
+   69.1,
+   73.8,
+   "svoje žive dni"
+  ],
+  [
+   74.0,
+   78.0,
+   "brez vseh skrbi,"
+  ],
+  [
+   78.0,
+   83.6,
+   "to me srčno veseli."
+  ],
+  [
+   85.0,
+   92.8,
+   "Konjički škrebljajo,\\Nker vozijo težko,"
+  ],
+  [
+   92.8,
+   101.6,
+   "ker vince peljajo,\\Nki močno je sladko."
+  ],
+  [
+   102.3,
+   106.3,
+   "Sladko vince piti,\\Nto me veseli,"
+  ],
+  [
+   106.3,
+   112.0,
+   "dobre volje biti\\Nsvoje žive dni,"
+  ],
+  [
+   112.1,
+   116.8,
+   "svoje žive dni"
+  ],
+  [
+   117.1,
+   121.2,
+   "brez vseh skrbi,"
+  ],
+  [
+   121.2,
+   127.9,
+   "to me srčno veseli."
+  ]
+ ]
+}

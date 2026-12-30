@@ -63,7 +63,8 @@ def main():
     pathlib.Path("t.ass").write_text(ass(song, duration), encoding="utf-8")
     shown = min(duration, float(sys.argv[3])) if len(sys.argv) > 3 else duration
     n = int(duration * FPS)
-    video = (f"[0:v]scale=3840:2160,zoompan=z='1+0.08*on/{n}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2'"
+    zoom = song.get("zoom", 0.08)
+    video = (f"[0:v]scale=3840:2160,zoompan=z='1+{zoom}*on/{n}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2'"
              f":d={n}:s=1920x1080:fps={FPS},eq=brightness=-0.04,ass=t.ass:fontsdir=fonts,"
              f"fade=t=in:d=0.6,fade=t=out:st={duration - 1.5}:d=1.5,format=yuv420p[v]")
     clean = "highpass=f=90,lowpass=f=6500,afftdn=nr=14:nt=s," if song.get("old") else ""

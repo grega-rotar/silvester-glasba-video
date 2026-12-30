@@ -1,0 +1,73 @@
+{
+ "title": "Čuk se je oženil",
+ "credit": "Slovenska ljudska  •  Izvaja: Darko Čater (CC BY)",
+ "background": "ozadja/cuk.jpg",
+ "audio": "audio/cuk.m4a",
+ "pos": [
+  1230,
+  590
+ ],
+ "size": 120,
+ "lines": [
+  [
+   19.2,
+   27.9,
+   "Čuk se je oženil,\\Ntralala, tralala,"
+  ],
+  [
+   27.9,
+   33.9,
+   "sova ga je vzela,\\Nhopsasa."
+  ],
+  [
+   35.0,
+   43.7,
+   "Čuk sedi na veji,\\Ntralala, tralala,"
+  ],
+  [
+   43.7,
+   49.6,
+   "sova na vereji,\\Nhopsasa."
+  ],
+  [
+   52.3,
+   61.0,
+   "Sova čuku miga,\\Ntralala, tralala,"
+  ],
+  [
+   61.0,
+   66.8,
+   "češ, pa se vzemiva,\\Nhopsasa."
+  ],
+  [
+   70.8,
+   79.2,
+   "Čuk pa sovo vpraša,\\Ntralala, tralala,"
+  ],
+  [
+   79.2,
+   85.4,
+   "kol'ko dota znaša,\\Nhopsasa."
+  ],
+  [
+   86.7,
+   95.2,
+   "Eno bučo vina,\\Ntralala, tralala,"
+  ],
+  [
+   95.2,
+   101.2,
+   "en'ga petelina,\\Nhopsasa."
+  ],
+  [
+   102.8,
+   111.0,
+   "Vino bova spila,\\Ntralala, tralala,"
+  ],
+  [
+   111.0,
+   117,
+   "bučo pa razbila,\\Nhopsasa."
+  ]
+ ]
+}

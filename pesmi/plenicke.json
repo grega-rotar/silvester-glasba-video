@@ -1,0 +1,78 @@
+{
+ "title": "Pleničke je prala",
+ "credit": "Slovenska ljudska  •  Izvaja: SKD Ajda Umag (CC BY, posnetek Igor Trček)",
+ "background": "ozadja/plenicke.jpg",
+ "audio": "audio/plenicke.webm",
+ "pos": [
+  1270,
+  570
+ ],
+ "size": 108,
+ "lead": 4,
+ "trim": [
+  0,
+  94
+ ],
+ "lines": [
+  [
+   0,
+   7.3,
+   "Pleničke je prala\\Npri mrzlem studenc',"
+  ],
+  [
+   7.3,
+   15.0,
+   "pa pride k njej fantič,\\Nkorajžen ko ptič,"
+  ],
+  [
+   15.0,
+   22.9,
+   "prav milo jo vpraša:\\Noj, ljubica ti,"
+  ],
+  [
+   22.9,
+   30.1,
+   "zakaj imaš solzne oči?"
+  ],
+  [
+   30.7,
+   38.3,
+   "Zakaj me sprašuješ,\\Nko sam dobro veš,"
+  ],
+  [
+   38.3,
+   46.1,
+   "kako je eni rož'ci\\Nv suhemu glaž'."
+  ],
+  [
+   46.1,
+   54.0,
+   "Če ji ne prilivaš,\\Nse kmal' posuši,"
+  ],
+  [
+   54.0,
+   62.0,
+   "zato imam solzne oči."
+  ],
+  [
+   62.4,
+   70.0,
+   "Lansko leto so cvele\\Nmi lilije lepo,"
+  ],
+  [
+   70.0,
+   77.8,
+   "a letos so vzele\\Nod mene slovo."
+  ],
+  [
+   77.8,
+   86.1,
+   "Zdaj sineku pojem,\\Nda lažje zaspi,"
+  ],
+  [
+   86.1,
+   93.2,
+   "zato imam solzne oči."
+  ]
+ ]
+}
