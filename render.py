@@ -7,7 +7,7 @@ Two rows are always visible: the row being sung and the next one.
 Row times in the JSON are seconds in the original recording.
 """
 import json, os, subprocess, sys, wave
-from multiprocessing import Process
+from multiprocessing import get_context
 
 import cv2
 import numpy as np
@@ -150,7 +150,7 @@ def main():
     song.audio("a.wav")
     n, cores = int(song.duration * FPS), os.cpu_count()
     cuts = [n * k // cores for k in range(cores + 1)]
-    jobs = [Process(target=part, args=(sys.argv[1], k, cuts[k], cuts[k + 1])) for k in range(cores)]
+    jobs = [get_context("spawn").Process(target=part, args=(sys.argv[1], k, cuts[k], cuts[k + 1])) for k in range(cores)]
     for j in jobs:
         j.start()
     for j in jobs:
